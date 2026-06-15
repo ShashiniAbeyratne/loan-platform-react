@@ -1,0 +1,74 @@
+version: '3.9'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      SA_PASSWORD: "${SA_PASSWORD}"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  gateway:
+    build:
+      context: .
+      dockerfile: src/gateway/LoanPlatform.Gateway/Dockerfile
+    ports:
+      - "5000:8080"
+    depends_on:
+      - loan-application
+      - risk-scoring
+      - notifications
+      - document-management
+
+  loan-application:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__LoanApplicationDb=Server=sqlserver;Database=LoanApplicationDb;User Id=sa;Password=${SA_PASSWORD};TrustServerCertificate=true
+      - RabbitMQ__Host=rabbitmq
+    depends_on:
+      - sqlserver
+      - rabbitmq
+
+  risk-scoring:
+    build:
+      context: .
+      dockerfile: src/services/risk-scoring/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__RiskScoringDb=Server=sqlserver;Database=RiskScoringDb;User Id=sa;Password=${SA_PASSWORD};TrustServerCertificate=true
+      - RabbitMQ__Host=rabbitmq
+    depends_on:
+      - sqlserver
+      - rabbitmq
+
+  notifications:
+    build:
+      context: .
+      dockerfile: src/services/notifications/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - RabbitMQ__Host=rabbitmq
+    depends_on:
+      - rabbitmq
+
+  document-management:
+    build:
+      context: .
+      dockerfile: src/services/document-management/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DocumentManagementDb=Server=sqlserver;Database=DocumentManagementDb;User Id=sa;Password=${SA_PASSWORD};TrustServerCertificate=true
+      - RabbitMQ__Host=rabbitmq
+    depends_on:
+      - sqlserver
+      - rabbitmq

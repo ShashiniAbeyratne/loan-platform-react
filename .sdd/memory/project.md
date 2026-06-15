@@ -34,5 +34,9 @@ CDN + Separate API (FE on CDN, API on app server)
 - templates/constitutions/react.md
 - templates/constitutions/csharp-microservice.md
 
+## Hosting
+- Frontend: Azure Static Web Apps
+- API: Azure Container Apps
+
 ## Initialised
 2026-06-11

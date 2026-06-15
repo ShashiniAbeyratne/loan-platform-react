@@ -1,0 +1,8 @@
+version: '3.9'
+
+# Copy this file to docker-compose.override.yml and set your local SA password.
+# docker-compose.override.yml is gitignored — never commit it.
+services:
+  sqlserver:
+    environment:
+      SA_PASSWORD: "YourLocalPassword123!"
