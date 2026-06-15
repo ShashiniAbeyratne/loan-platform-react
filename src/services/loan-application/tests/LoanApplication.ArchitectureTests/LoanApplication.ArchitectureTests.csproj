@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\LoanApplication.Domain\LoanApplication.Domain.csproj" />
+    <ProjectReference Include="..\..\LoanApplication.Application\LoanApplication.Application.csproj" />
+    <ProjectReference Include="..\..\LoanApplication.Infrastructure\LoanApplication.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\LoanApplication.API\LoanApplication.API.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="3.*" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.*" />
+    <PackageReference Include="NetArchTest.Rules" Version="1.*" />
+  </ItemGroup>
+</Project>

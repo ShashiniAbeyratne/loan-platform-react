@@ -1,6 +1,197 @@
 
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-# Minimum Visual Studio Version = 17.0.0.0
-# Created by: /sdd-init scaffold
-# Add projects via: dotnet sln add <project.csproj>
+VisualStudioVersion = 17.5.33516.290
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "loan-application", "loan-application", "{10000000-0000-0000-0000-000000000001}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.Domain", "src\services\loan-application\LoanApplication.Domain\LoanApplication.Domain.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3301}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.Application", "src\services\loan-application\LoanApplication.Application\LoanApplication.Application.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3302}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.Infrastructure", "src\services\loan-application\LoanApplication.Infrastructure\LoanApplication.Infrastructure.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3303}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.API", "src\services\loan-application\LoanApplication.API\LoanApplication.API.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3304}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "loan-application-tests", "loan-application-tests", "{10000000-0000-0000-0000-000000000002}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.UnitTests", "src\services\loan-application\tests\LoanApplication.UnitTests\LoanApplication.UnitTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3305}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.IntegrationTests", "src\services\loan-application\tests\LoanApplication.IntegrationTests\LoanApplication.IntegrationTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3306}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanApplication.ArchitectureTests", "src\services\loan-application\tests\LoanApplication.ArchitectureTests\LoanApplication.ArchitectureTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3307}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "risk-scoring", "risk-scoring", "{10000000-0000-0000-0000-000000000003}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.Domain", "src\services\risk-scoring\RiskScoring.Domain\RiskScoring.Domain.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3311}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.Application", "src\services\risk-scoring\RiskScoring.Application\RiskScoring.Application.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3312}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.Infrastructure", "src\services\risk-scoring\RiskScoring.Infrastructure\RiskScoring.Infrastructure.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3313}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.API", "src\services\risk-scoring\RiskScoring.API\RiskScoring.API.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3314}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "risk-scoring-tests", "risk-scoring-tests", "{10000000-0000-0000-0000-000000000004}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.UnitTests", "src\services\risk-scoring\tests\RiskScoring.UnitTests\RiskScoring.UnitTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3315}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.IntegrationTests", "src\services\risk-scoring\tests\RiskScoring.IntegrationTests\RiskScoring.IntegrationTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3316}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RiskScoring.ArchitectureTests", "src\services\risk-scoring\tests\RiskScoring.ArchitectureTests\RiskScoring.ArchitectureTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3317}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "notifications", "notifications", "{10000000-0000-0000-0000-000000000005}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Notifications.Service", "src\services\notifications\Notifications.Service\Notifications.Service.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3321}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Notifications.UnitTests", "src\services\notifications\tests\Notifications.UnitTests\Notifications.UnitTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3322}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Notifications.IntegrationTests", "src\services\notifications\tests\Notifications.IntegrationTests\Notifications.IntegrationTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3323}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "document-management", "document-management", "{10000000-0000-0000-0000-000000000006}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DocumentManagement.Service", "src\services\document-management\DocumentManagement.Service\DocumentManagement.Service.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3331}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DocumentManagement.UnitTests", "src\services\document-management\tests\DocumentManagement.UnitTests\DocumentManagement.UnitTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3332}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DocumentManagement.IntegrationTests", "src\services\document-management\tests\DocumentManagement.IntegrationTests\DocumentManagement.IntegrationTests.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3333}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infrastructure", "infrastructure", "{10000000-0000-0000-0000-000000000007}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanPlatform.Identity", "src\services\identity\LoanPlatform.Identity\LoanPlatform.Identity.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3341}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanPlatform.Gateway", "src\gateway\LoanPlatform.Gateway\LoanPlatform.Gateway.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3351}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanPlatform.AppHost", "src\app-host\LoanPlatform.AppHost\LoanPlatform.AppHost.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3361}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LoanPlatform.ServiceDefaults", "src\app-host\LoanPlatform.ServiceDefaults\LoanPlatform.ServiceDefaults.csproj", "{3F2504E0-4F89-11D3-9A0C-0305E82C3362}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3301}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3301}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3301}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3301}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3302}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3302}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3302}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3302}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3303}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3303}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3303}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3303}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3304}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3304}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3304}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3304}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3305}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3305}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3305}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3305}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3306}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3306}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3306}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3306}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3307}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3307}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3307}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3307}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3311}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3311}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3311}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3311}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3312}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3312}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3312}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3312}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3313}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3313}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3313}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3313}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3314}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3314}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3314}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3314}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3315}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3315}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3315}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3315}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3316}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3316}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3316}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3316}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3317}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3317}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3317}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3317}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3321}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3322}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3322}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3322}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3322}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3323}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3323}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3323}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3323}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3331}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3331}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3331}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3331}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3332}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3332}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3332}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3332}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3333}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3333}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3333}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3333}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3341}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3341}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3341}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3341}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3351}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3351}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3351}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3351}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3361}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3361}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3361}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3361}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3362}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3362}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3362}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3362}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3301} = {10000000-0000-0000-0000-000000000001}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3302} = {10000000-0000-0000-0000-000000000001}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3303} = {10000000-0000-0000-0000-000000000001}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3304} = {10000000-0000-0000-0000-000000000001}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3305} = {10000000-0000-0000-0000-000000000002}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3306} = {10000000-0000-0000-0000-000000000002}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3307} = {10000000-0000-0000-0000-000000000002}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3311} = {10000000-0000-0000-0000-000000000003}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3312} = {10000000-0000-0000-0000-000000000003}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3313} = {10000000-0000-0000-0000-000000000003}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3314} = {10000000-0000-0000-0000-000000000003}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3315} = {10000000-0000-0000-0000-000000000004}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3316} = {10000000-0000-0000-0000-000000000004}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3317} = {10000000-0000-0000-0000-000000000004}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3321} = {10000000-0000-0000-0000-000000000005}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3322} = {10000000-0000-0000-0000-000000000005}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3323} = {10000000-0000-0000-0000-000000000005}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3331} = {10000000-0000-0000-0000-000000000006}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3332} = {10000000-0000-0000-0000-000000000006}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3333} = {10000000-0000-0000-0000-000000000006}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3341} = {10000000-0000-0000-0000-000000000007}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3351} = {10000000-0000-0000-0000-000000000007}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3361} = {10000000-0000-0000-0000-000000000007}
+		{3F2504E0-4F89-11D3-9A0C-0305E82C3362} = {10000000-0000-0000-0000-000000000007}
+	EndGlobalSection
+EndGlobal
